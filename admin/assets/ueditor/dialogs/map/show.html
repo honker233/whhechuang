@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>百度地图API自定义地图</title>
+    <style>
+        html,body,#dituContent{margin:0;width:100%;height:100%;overflow:hidden}
+        .map-fallback{box-sizing:border-box;width:100%;height:100%;min-height:260px;display:flex;align-items:center;justify-content:center;background:#eef3f7;color:#335064;font:16px/1.8 "Microsoft YaHei",Arial,sans-serif;text-align:center;border:1px solid #d4e0ea}
+        .map-fallback strong{display:block;color:#174a7c;font-size:18px}
+    </style>
+    <script type="text/javascript" src="../../../../../_assets/api.map.baidu.com/api__q_0498b96e55"></script>
+</head>
+<body onload="initMap();">
+<div id="dituContent"></div>
+<script>
+function getParam(name) {
+    return location.href.match(new RegExp('[?#&]' + name + '=([^?#&]+)', 'i')) ? decodeURIComponent(RegExp.$1) : '';
+}
+function showFallback() {
+    document.getElementById('dituContent').innerHTML = '<div class="map-fallback"><div><strong>威海合创新材料科技有限公司</strong>地址：威海市文登经济开发区漳州路8号</div></div>';
+}
+function initMap() {
+    var widthParam = parseInt(getParam('width'), 10) || document.documentElement.clientWidth || 697;
+    var heightParam = parseInt(getParam('height'), 10) || document.documentElement.clientHeight || 344;
+    var centerParam = getParam('center') || '122.122796,37.235959';
+    var markersParam = getParam('markers') || centerParam;
+    var zoomParam = parseInt(getParam('zoom'), 10) || 15;
+    var dituContent = document.getElementById('dituContent');
+    dituContent.style.width = widthParam + 'px';
+    dituContent.style.height = heightParam + 'px';
+
+    if (!window.BMap) {
+        showFallback();
+        return;
+    }
+    try {
+        var centerArr = centerParam.split(',');
+        var markersArr = markersParam.split(',');
+        var map = new BMap.Map('dituContent');
+        var point = new BMap.Point(parseFloat(centerArr[0]), parseFloat(centerArr[1]));
+        map.centerAndZoom(point, zoomParam);
+        map.enableDragging();
+        map.enableScrollWheelZoom();
+        map.enableDoubleClickZoom();
+        map.enableKeyboard();
+        map.addControl(new BMap.NavigationControl({anchor: BMAP_ANCHOR_TOP_LEFT, type: BMAP_NAVIGATION_CONTROL_LARGE}));
+        map.addControl(new BMap.OverviewMapControl({anchor: BMAP_ANCHOR_BOTTOM_RIGHT, isOpen: 1}));
+        map.addControl(new BMap.ScaleControl({anchor: BMAP_ANCHOR_BOTTOM_LEFT}));
+        var markerPoint = new BMap.Point(parseFloat(markersArr[0]), parseFloat(markersArr[1]));
+        map.addOverlay(new BMap.Marker(markerPoint));
+    } catch (error) {
+        showFallback();
+    }
+}
+</script>
+</body>
+</html>

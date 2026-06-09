@@ -1,0 +1,985 @@
+{
+  "mirroredAt": "2026-06-09T04:44:13.244Z",
+  "origin": "http://www.whhechuang.cn",
+  "pages": [
+    {
+      "url": "http://www.whhechuang.cn/",
+      "file": "index.html",
+      "bytes": 47971
+    },
+    {
+      "url": "http://www.whhechuang.cn/about/",
+      "file": "about/index.html",
+      "bytes": 20453
+    },
+    {
+      "url": "http://www.whhechuang.cn/product/",
+      "file": "product/index.html",
+      "bytes": 20888
+    },
+    {
+      "url": "http://www.whhechuang.cn/news/",
+      "file": "news/index.html",
+      "bytes": 18536
+    },
+    {
+      "url": "http://www.whhechuang.cn/product/750.html",
+      "file": "product/750.html",
+      "bytes": 24218
+    },
+    {
+      "url": "http://www.whhechuang.cn/product/741.html",
+      "file": "product/741.html",
+      "bytes": 25458
+    },
+    {
+      "url": "http://www.whhechuang.cn/product/740.html",
+      "file": "product/740.html",
+      "bytes": 25788
+    },
+    {
+      "url": "http://www.whhechuang.cn/product/739.html",
+      "file": "product/739.html",
+      "bytes": 25132
+    },
+    {
+      "url": "http://www.whhechuang.cn/product/738.html",
+      "file": "product/738.html",
+      "bytes": 24609
+    },
+    {
+      "url": "http://www.whhechuang.cn/about_about/",
+      "file": "about_about/index.html",
+      "bytes": 20375
+    },
+    {
+      "url": "http://www.whhechuang.cn/about_about/gsjj9f6.html",
+      "file": "about_about/gsjj9f6.html",
+      "bytes": 20375
+    },
+    {
+      "url": "http://www.whhechuang.cn/product/1/",
+      "file": "product/1/index.html",
+      "bytes": 20862
+    },
+    {
+      "url": "http://www.whhechuang.cn/product/4/",
+      "file": "product/4/index.html",
+      "bytes": 20862
+    },
+    {
+      "url": "http://www.whhechuang.cn/album/abc/",
+      "file": "album/abc/index.html",
+      "bytes": 20892
+    },
+    {
+      "url": "http://www.whhechuang.cn/about_contact/",
+      "file": "about_contact/index.html",
+      "bytes": 18385
+    },
+    {
+      "url": "http://www.whhechuang.cn/about_contact/lxc2e.html",
+      "file": "about_contact/lxc2e.html",
+      "bytes": 18385
+    },
+    {
+      "url": "http://www.whhechuang.cn/inquiry/",
+      "file": "inquiry/index.html",
+      "bytes": 22938
+    },
+    {
+      "url": "http://www.whhechuang.cn/search.php",
+      "file": "search.html",
+      "bytes": 86
+    },
+    {
+      "url": "http://www.whhechuang.cn/search.php?wd=",
+      "file": "search.html",
+      "bytes": 86
+    },
+    {
+      "url": "http://www.whhechuang.cn/about_yfzx/yfzxdd2.html",
+      "file": "about_yfzx/yfzxdd2.html",
+      "bytes": 20488
+    },
+    {
+      "url": "http://www.whhechuang.cn/case/116.html",
+      "file": "case/116.html",
+      "bytes": 22031
+    },
+    {
+      "url": "http://www.whhechuang.cn/case/115.html",
+      "file": "case/115.html",
+      "bytes": 22100
+    },
+    {
+      "url": "http://www.whhechuang.cn/case/114.html",
+      "file": "case/114.html",
+      "bytes": 22097
+    },
+    {
+      "url": "http://www.whhechuang.cn/case/112.html",
+      "file": "case/112.html",
+      "bytes": 22019
+    },
+    {
+      "url": "http://www.whhechuang.cn/case/",
+      "file": "case/index.html",
+      "bytes": 19866
+    },
+    {
+      "url": "http://www.whhechuang.cn/sitemap/",
+      "file": "sitemap/index.html",
+      "bytes": 19898
+    },
+    {
+      "url": "http://www.whhechuang.cn/news/1/",
+      "file": "news/1/index.html",
+      "bytes": 18751
+    },
+    {
+      "url": "http://www.whhechuang.cn/news/2/",
+      "file": "news/2/index.html",
+      "bytes": 18751
+    },
+    {
+      "url": "http://www.whhechuang.cn/news/3/",
+      "file": "news/3/index.html",
+      "bytes": 18751
+    },
+    {
+      "url": "http://www.whhechuang.cn/browse.php?model=product&id=750",
+      "file": "browse__q_3ed5afff6c.js",
+      "bytes": 22
+    },
+    {
+      "url": "http://www.whhechuang.cn/browse.php?model=product&id=741",
+      "file": "browse__q_7f696cbac1.js",
+      "bytes": 21
+    },
+    {
+      "url": "http://www.whhechuang.cn/browse.php?model=product&id=740",
+      "file": "browse__q_1ff9d34d6b.js",
+      "bytes": 21
+    },
+    {
+      "url": "http://www.whhechuang.cn/browse.php?model=product&id=739",
+      "file": "browse__q_4e2897bd17.js",
+      "bytes": 22
+    },
+    {
+      "url": "http://www.whhechuang.cn/browse.php?model=product&id=738",
+      "file": "browse__q_62656652d6.js",
+      "bytes": 22
+    },
+    {
+      "url": "http://www.whhechuang.cn/admin/assets/ueditor/dialogs/map/show.html",
+      "file": "admin/assets/ueditor/dialogs/map/show.html",
+      "bytes": 5089
+    },
+    {
+      "url": "http://www.whhechuang.cn/case/1/",
+      "file": "case/1/index.html",
+      "bytes": 20095
+    },
+    {
+      "url": "http://www.whhechuang.cn/browse.php?model=case&id=116",
+      "file": "browse__q_92c9d754bb.js",
+      "bytes": 21
+    },
+    {
+      "url": "http://www.whhechuang.cn/browse.php?model=case&id=115",
+      "file": "browse__q_3314f0553b.js",
+      "bytes": 21
+    },
+    {
+      "url": "http://www.whhechuang.cn/browse.php?model=case&id=114",
+      "file": "browse__q_1032952dae.js",
+      "bytes": 21
+    },
+    {
+      "url": "http://www.whhechuang.cn/browse.php?model=case&id=112",
+      "file": "browse__q_cbd201b1a1.js",
+      "bytes": 21
+    },
+    {
+      "url": "http://www.whhechuang.cn/about/gsjj9f6.html",
+      "file": "about/gsjj9f6.html",
+      "bytes": 20453
+    },
+    {
+      "url": "http://www.whhechuang.cn/job/18/",
+      "file": "job/18/index.html",
+      "bytes": 18694
+    },
+    {
+      "url": "http://www.whhechuang.cn/job/19/",
+      "file": "job/19/index.html",
+      "bytes": 18694
+    },
+    {
+      "url": "http://www.whhechuang.cn/download/abc123/",
+      "file": "download/abc123/index.html",
+      "bytes": 18496
+    },
+    {
+      "url": "http://www.whhechuang.cn/job/",
+      "file": "job/index.html",
+      "bytes": 18482
+    },
+    {
+      "url": "http://www.whhechuang.cn/download/",
+      "file": "download/index.html",
+      "bytes": 18289
+    }
+  ],
+  "assets": [
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/917fa117a5a0f98a3eb4564400164724deee8b46.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/917fa117a5a0f98a3eb4564400164724deee8b46.png",
+      "bytes": 12616
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/bootstrap.css",
+      "file": "_assets/gcdn.myxypt.com/libs/bootstrap.css",
+      "bytes": 121200
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/jquery.validator.css",
+      "file": "_assets/gcdn.myxypt.com/libs/jquery.validator.css",
+      "bytes": 3532
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/owl.carousel.css",
+      "file": "_assets/gcdn.myxypt.com/libs/owl.carousel.css",
+      "bytes": 3351
+    },
+    {
+      "url": "http://cdn.myxypt.com/b0ocxygg/t/1/assets/app.css?v=1726040598",
+      "file": "_assets/cdn.myxypt.com/b0ocxygg/t/1/assets/app__q_36624c783f.css",
+      "bytes": 122985
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/swiper.min.css",
+      "file": "_assets/gcdn.myxypt.com/libs/swiper.min.css",
+      "bytes": 19778
+    },
+    {
+      "url": "http://cdn.myxypt.com/b0ocxygg/t/1/assets/main.css?v=1726040707",
+      "file": "_assets/cdn.myxypt.com/b0ocxygg/t/1/assets/main__q_fcdd65921a.css",
+      "bytes": 72563
+    },
+    {
+      "url": "http://cdn.myxypt.com/assets/animate.min.css",
+      "file": "_assets/cdn.myxypt.com/assets/animate.min.css",
+      "bytes": 53883
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/jquery.js",
+      "file": "_assets/gcdn.myxypt.com/libs/jquery.js",
+      "bytes": 97163
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/owl.carousel.js",
+      "file": "_assets/gcdn.myxypt.com/libs/owl.carousel.js",
+      "bytes": 44342
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/jquery.validator.js",
+      "file": "_assets/gcdn.myxypt.com/libs/jquery.validator.js",
+      "bytes": 20885
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/jquery.SuperSlide.js",
+      "file": "_assets/gcdn.myxypt.com/libs/jquery.SuperSlide.js",
+      "bytes": 13529
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/validator.cn.js",
+      "file": "_assets/gcdn.myxypt.com/libs/validator.cn.js",
+      "bytes": 3089
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/swiper.min.js",
+      "file": "_assets/gcdn.myxypt.com/libs/swiper.min.js",
+      "bytes": 127934
+    },
+    {
+      "url": "http://cdn.myxypt.com/b0ocxygg/t/1/assets/app.js?v=1681118948",
+      "file": "_assets/cdn.myxypt.com/b0ocxygg/t/1/assets/app__q_811393fa4d.js",
+      "bytes": 4080
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/35a81e4344fbca549afa66f9f1f13cf50b7aa74c.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/35a81e4344fbca549afa66f9f1f13cf50b7aa74c.png",
+      "bytes": 19219
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/f32073b222fa9ce6b6cef34d0d37d9d65213c2ff.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/f32073b222fa9ce6b6cef34d0d37d9d65213c2ff.jpg",
+      "bytes": 714801
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/f07a0a7d24e26914ba19c2b3daee34d917020988.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/f07a0a7d24e26914ba19c2b3daee34d917020988.jpg",
+      "bytes": 1079393
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/233254c65e48a96f1577883b6f5322c7dd600cdd.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/233254c65e48a96f1577883b6f5322c7dd600cdd.jpg",
+      "bytes": 131691
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/ed642509120c53aa87ed527292f0e94399751a95.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/ed642509120c53aa87ed527292f0e94399751a95.jpg",
+      "bytes": 72861
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/b3fb36f02c1a5b98120073a17fb0150526adef87.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/b3fb36f02c1a5b98120073a17fb0150526adef87.jpg",
+      "bytes": 28377
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/45968d1c44cb8724d28150f4edae75d1ff175e2d.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/45968d1c44cb8724d28150f4edae75d1ff175e2d__q_9ab36b7f56.jpg",
+      "bytes": 60269
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/d52dd8f56648ab47916a4c947eb6600fee3f452f.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/d52dd8f56648ab47916a4c947eb6600fee3f452f__q_9ab36b7f56.jpg",
+      "bytes": 97051
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/6b6c601d235c64f5094d48c721822623c1548b3c.png?x-oss-process=image/resize,m_lfit,h_800,w_800",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/6b6c601d235c64f5094d48c721822623c1548b3c__q_9ab36b7f56.png",
+      "bytes": 146297
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/18f94a4ac599876d0652aa50680af5117faaa49d.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/18f94a4ac599876d0652aa50680af5117faaa49d.png",
+      "bytes": 6741
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/9079bf162705b9d1962a32ba98445501f25afa07.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/9079bf162705b9d1962a32ba98445501f25afa07.png",
+      "bytes": 9527
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/a80e0f6a55ebbe137111dbf5c8ac27752763eeb3.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/a80e0f6a55ebbe137111dbf5c8ac27752763eeb3.png",
+      "bytes": 15718
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/1ef9d68842b136f2aff75d6e52c17d95e763e9fe.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/1ef9d68842b136f2aff75d6e52c17d95e763e9fe.png",
+      "bytes": 11999
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/1cc6d2253ba23234b47dc933c78dca59486efffe.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/1cc6d2253ba23234b47dc933c78dca59486efffe.png",
+      "bytes": 135076
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/ee213e9c626480fcd82f79c08463afc0631efcec.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/ee213e9c626480fcd82f79c08463afc0631efcec.png",
+      "bytes": 186861
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/94620091dff0a45ee6e7eb26968ad3ad7b6a29bf.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/94620091dff0a45ee6e7eb26968ad3ad7b6a29bf.png",
+      "bytes": 151966
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/c3f3c62ea9e72ab53a612a68d4396b14c2101007.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/c3f3c62ea9e72ab53a612a68d4396b14c2101007.png",
+      "bytes": 301255
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/a2460b814cbaf371552bd604e7705452e69539d0.jpg?x-oss-process=image/resize,m_lfit,h_1200,w_1200",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/a2460b814cbaf371552bd604e7705452e69539d0__q_493ec14263.jpg",
+      "bytes": 960074
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/d52b6f2a887ac6d461ffa08e5c449b1ac466f1ca.jpg?x-oss-process=image/resize,m_lfit,h_1200,w_1200",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/d52b6f2a887ac6d461ffa08e5c449b1ac466f1ca__q_493ec14263.jpg",
+      "bytes": 1057997
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/d838dec2aae2b1770fd2ad2f9fb3775c53d942e8.jpg?x-oss-process=image/resize,m_lfit,h_1200,w_1200",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/d838dec2aae2b1770fd2ad2f9fb3775c53d942e8__q_493ec14263.jpg",
+      "bytes": 724896
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/bd053dd2c13a68e2d3e280b9902cd6494cf0946c.jpg?x-oss-process=image/resize,m_lfit,h_1200,w_1200",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/bd053dd2c13a68e2d3e280b9902cd6494cf0946c__q_493ec14263.jpg",
+      "bytes": 541176
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/11b5ed26d93a4952a2f7230070379316b447b6ef.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/11b5ed26d93a4952a2f7230070379316b447b6ef.png",
+      "bytes": 506
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/7a136653c51ab212f3169244642209e0a3fc1a7c.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/7a136653c51ab212f3169244642209e0a3fc1a7c.png",
+      "bytes": 706
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/63f14d0f48250d24dc397e68a75d294757f0d958.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/63f14d0f48250d24dc397e68a75d294757f0d958.png",
+      "bytes": 532
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/98524635a4d85960bb696c18156d1ae6c55fffbe.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/98524635a4d85960bb696c18156d1ae6c55fffbe.png",
+      "bytes": 641
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/6553acdfc464ed3df12cd8f6d486c24d8974de20.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/6553acdfc464ed3df12cd8f6d486c24d8974de20.png",
+      "bytes": 886
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/800ce42a6c1e2ae478e03b729dbcd29bb6ad0ee5.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/800ce42a6c1e2ae478e03b729dbcd29bb6ad0ee5.png",
+      "bytes": 2093
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/8f8253171f94e5da41466382876d3df022206081.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/8f8253171f94e5da41466382876d3df022206081.png",
+      "bytes": 1111
+    },
+    {
+      "url": "http://www.whhechuang.cn/rss.xml",
+      "file": "_assets/www.whhechuang.cn/rss.xml",
+      "bytes": 9573
+    },
+    {
+      "url": "http://www.whhechuang.cn/sitemap.xml",
+      "file": "_assets/www.whhechuang.cn/sitemap.xml",
+      "bytes": 1337
+    },
+    {
+      "url": "http://cdn.myxypt.com/assets/iconfont.css",
+      "file": "_assets/cdn.myxypt.com/assets/iconfont.css",
+      "bytes": 8995
+    },
+    {
+      "url": "http://cdn.myxypt.com/b0ocxygg/t/1/assets/main.js?v=1681118948",
+      "file": "_assets/cdn.myxypt.com/b0ocxygg/t/1/assets/main__q_811393fa4d.js",
+      "bytes": 6376
+    },
+    {
+      "url": "http://cdn.myxypt.com/assets/canvas-nest.min.js.js",
+      "file": "_assets/cdn.myxypt.com/assets/canvas-nest.min.js.js",
+      "bytes": 2747
+    },
+    {
+      "url": "http://cdn.myxypt.com/assets/wow.min.js",
+      "file": "_assets/cdn.myxypt.com/assets/wow.min.js",
+      "bytes": 7057
+    },
+    {
+      "url": "http://gcdn.myxypt.com/fonts/glyphicons-halflings-regular.woff2",
+      "file": "_assets/gcdn.myxypt.com/fonts/glyphicons-halflings-regular.woff2",
+      "bytes": 18028
+    },
+    {
+      "url": "https://gcdn.myxypt.com/images/icon_spirit.png",
+      "file": "_assets/gcdn.myxypt.com/images/icon_spirit.png",
+      "bytes": 12579
+    },
+    {
+      "url": "https://gcdn.myxypt.com/images/loading.gif",
+      "file": "_assets/gcdn.myxypt.com/images/loading.gif",
+      "bytes": 457
+    },
+    {
+      "url": "https://gcdn.myxypt.com/images/validator_default.png",
+      "file": "_assets/gcdn.myxypt.com/images/validator_default.png",
+      "bytes": 423
+    },
+    {
+      "url": "https://gcdn.myxypt.com/images/validator_simple.png",
+      "file": "_assets/gcdn.myxypt.com/images/validator_simple.png",
+      "bytes": 1394
+    },
+    {
+      "url": "https://gcdn.myxypt.com/images/kf.png",
+      "file": "_assets/gcdn.myxypt.com/images/kf.png",
+      "bytes": 14499
+    },
+    {
+      "url": "https://gcdn.myxypt.com/images/xypg-job-jt.png",
+      "file": "_assets/gcdn.myxypt.com/images/xypg-job-jt.png",
+      "bytes": 213
+    },
+    {
+      "url": "https://gcdn.myxypt.com/images/star-h.png",
+      "file": "_assets/gcdn.myxypt.com/images/star-h.png",
+      "bytes": 15181
+    },
+    {
+      "url": "http://cdn.myxypt.com/8fcd86a3/21/09/38a0926f8fbbf676fd2d3ac4f004cf9dd9700dce.jpg",
+      "file": "_assets/cdn.myxypt.com/8fcd86a3/21/09/38a0926f8fbbf676fd2d3ac4f004cf9dd9700dce.jpg",
+      "bytes": 7432
+    },
+    {
+      "url": "https://gcdn.myxypt.com/images/link.png",
+      "file": "_assets/gcdn.myxypt.com/images/link.png",
+      "bytes": 1105
+    },
+    {
+      "url": "https://gcdn.xyptcdn.com/images/flsm-bg.jpg",
+      "file": "_assets/gcdn.xyptcdn.com/images/flsm-bg.jpg",
+      "bytes": 80240
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/884025ab83f26639e74c4ba89ae089fce889cd44.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/884025ab83f26639e74c4ba89ae089fce889cd44.png",
+      "bytes": 185
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/f8534dd2f69883bf9d2bec479094e2ee6664b9aa.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/f8534dd2f69883bf9d2bec479094e2ee6664b9aa.png",
+      "bytes": 539
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/7f6c76bc37fcd78782dbef2af398be710df822dd.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/7f6c76bc37fcd78782dbef2af398be710df822dd.png",
+      "bytes": 277
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/c38112b2e7a4ea9f892ede8d22c2bdf74b0b2d17.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/c38112b2e7a4ea9f892ede8d22c2bdf74b0b2d17.png",
+      "bytes": 253
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/14e0e01e41dca8206799bdf74ed9743b70cbb3b5.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/14e0e01e41dca8206799bdf74ed9743b70cbb3b5.png",
+      "bytes": 234
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/f9fb149668db99aa03e07fa4a643e6bc5be7997e.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/f9fb149668db99aa03e07fa4a643e6bc5be7997e.png",
+      "bytes": 57081
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/24f37cf207504e6c1906e9d2aa8a7e682d7b734a.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/24f37cf207504e6c1906e9d2aa8a7e682d7b734a.png",
+      "bytes": 2551
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/7c5519775332b59fe6b5fd90e412f1b6b6dfaf7b.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/7c5519775332b59fe6b5fd90e412f1b6b6dfaf7b.png",
+      "bytes": 372
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/710d2dfe69505ac90c44be000c8af61e6df9cb7a.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/710d2dfe69505ac90c44be000c8af61e6df9cb7a.png",
+      "bytes": 1302
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/6d0646ba88e9fcc6226605210073b7ab327e4df7.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/6d0646ba88e9fcc6226605210073b7ab327e4df7.png",
+      "bytes": 1438
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/304d1fd4370175f4989cf93e8174feaf1b02f68c.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/304d1fd4370175f4989cf93e8174feaf1b02f68c.png",
+      "bytes": 1353
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/8b20b1ae718a96b8cc8481565ee10554e37be2b2.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/8b20b1ae718a96b8cc8481565ee10554e37be2b2.png",
+      "bytes": 1243
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/1ac78af9b237599b92470921bb87bb065feb3ec0.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/1ac78af9b237599b92470921bb87bb065feb3ec0.png",
+      "bytes": 116
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/7bcce95111affbc8226bf26b30773464793d0870.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/7bcce95111affbc8226bf26b30773464793d0870.png",
+      "bytes": 92
+    },
+    {
+      "url": "http://cdn.xypt.top/dc27b7b2/21/06/7662deb10d461c0ba6dde53f0a0c419d9a0e9235.png",
+      "file": "_assets/cdn.xypt.top/dc27b7b2/21/06/7662deb10d461c0ba6dde53f0a0c419d9a0e9235.png",
+      "bytes": 92
+    },
+    {
+      "url": "http://cdn.xypt.top/dc27b7b2/21/06/d738c2d4bfc6e0251c74890f346e040429931133.png",
+      "file": "_assets/cdn.xypt.top/dc27b7b2/21/06/d738c2d4bfc6e0251c74890f346e040429931133.png",
+      "bytes": 215
+    },
+    {
+      "url": "http://cdn.xypt.top/dc27b7b2/21/06/9e0dded4ff78d3a9b9004ba8d2751e5993d7c891.png",
+      "file": "_assets/cdn.xypt.top/dc27b7b2/21/06/9e0dded4ff78d3a9b9004ba8d2751e5993d7c891.png",
+      "bytes": 236
+    },
+    {
+      "url": "http://cdn.myxypt.com/9a96a6bb/21/11/522425d37db84f90316f779523dd29d0524cea74.png",
+      "file": "_assets/cdn.myxypt.com/9a96a6bb/21/11/522425d37db84f90316f779523dd29d0524cea74.png",
+      "bytes": 57081
+    },
+    {
+      "url": "http://cdn.xypt.top/dc27b7b2/21/06/b5341c2d492c52ca55d791c545717fa5cd9e5baa.png",
+      "file": "_assets/cdn.xypt.top/dc27b7b2/21/06/b5341c2d492c52ca55d791c545717fa5cd9e5baa.png",
+      "bytes": 269
+    },
+    {
+      "url": "http://cdn.xypt.top/dc27b7b2/21/06/6ac15a7ebbaa3075f0f1ebdbcf9964eb9bfe8ad9.png",
+      "file": "_assets/cdn.xypt.top/dc27b7b2/21/06/6ac15a7ebbaa3075f0f1ebdbcf9964eb9bfe8ad9.png",
+      "bytes": 270
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/share.min.css",
+      "file": "_assets/gcdn.myxypt.com/libs/share.min.css",
+      "bytes": 4047
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/jquery.share.min.js",
+      "file": "_assets/gcdn.myxypt.com/libs/jquery.share.min.js",
+      "bytes": 24203
+    },
+    {
+      "url": "http://cdn.myxypt.com/assets/rem.js",
+      "file": "_assets/cdn.myxypt.com/assets/rem.js",
+      "bytes": 3762
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/623766c43dd214ad59caec228efb731d3196ba22.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/623766c43dd214ad59caec228efb731d3196ba22.jpg",
+      "bytes": 471358
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/f62de3dc2b80b28accd1ed177948cb218ad62c44.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/f62de3dc2b80b28accd1ed177948cb218ad62c44.jpg",
+      "bytes": 22673
+    },
+    {
+      "url": "http://gcdn.myxypt.com/fonts/iconfont.eot",
+      "file": "_assets/gcdn.myxypt.com/fonts/iconfont.eot",
+      "bytes": 9580
+    },
+    {
+      "url": "http://gcdn.myxypt.com/fonts/iconfont.eot?",
+      "file": "_assets/gcdn.myxypt.com/fonts/iconfont.eot",
+      "bytes": 9580
+    },
+    {
+      "url": "http://gcdn.myxypt.com/fonts/iconfont.woff",
+      "file": "_assets/gcdn.myxypt.com/fonts/iconfont.woff",
+      "bytes": 6364
+    },
+    {
+      "url": "http://gcdn.myxypt.com/fonts/iconfont.ttf",
+      "file": "_assets/gcdn.myxypt.com/fonts/iconfont.ttf",
+      "bytes": 9296
+    },
+    {
+      "url": "http://gcdn.myxypt.com/fonts/iconfont.svg",
+      "file": "_assets/gcdn.myxypt.com/fonts/iconfont.svg",
+      "bytes": 9995
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/9ca026e8706cb5efc4386218f235565b5c2572a6.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/9ca026e8706cb5efc4386218f235565b5c2572a6.png",
+      "bytes": 984528
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/45968d1c44cb8724d28150f4edae75d1ff175e2d.jpg?x-oss-process=image/resize,m_lfit,h_400,w_400",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/45968d1c44cb8724d28150f4edae75d1ff175e2d__q_83a355792f.jpg",
+      "bytes": 60269
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/d52dd8f56648ab47916a4c947eb6600fee3f452f.jpg?x-oss-process=image/resize,m_lfit,h_400,w_400",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/d52dd8f56648ab47916a4c947eb6600fee3f452f__q_83a355792f.jpg",
+      "bytes": 70713
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/6b6c601d235c64f5094d48c721822623c1548b3c.png?x-oss-process=image/resize,m_lfit,h_400,w_400",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/6b6c601d235c64f5094d48c721822623c1548b3c__q_83a355792f.png",
+      "bytes": 93280
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/e679339b2d5656d24ac0d342ccea208cb0bafe7a.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/e679339b2d5656d24ac0d342ccea208cb0bafe7a.jpg",
+      "bytes": 390746
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/qrcode.js",
+      "file": "_assets/gcdn.myxypt.com/libs/qrcode.js",
+      "bytes": 40291
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/45968d1c44cb8724d28150f4edae75d1ff175e2d.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/45968d1c44cb8724d28150f4edae75d1ff175e2d.jpg",
+      "bytes": 57538
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/easyzoom.js",
+      "file": "_assets/gcdn.myxypt.com/libs/easyzoom.js",
+      "bytes": 4072
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/d52dd8f56648ab47916a4c947eb6600fee3f452f.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/d52dd8f56648ab47916a4c947eb6600fee3f452f.jpg",
+      "bytes": 90278
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/324a01df773c9b967345ddee64f8b644e2ccbb81.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/324a01df773c9b967345ddee64f8b644e2ccbb81.jpg",
+      "bytes": 80569
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/682819551fb032f6f5521da4a54e8c92eccd0d02.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/682819551fb032f6f5521da4a54e8c92eccd0d02.jpg",
+      "bytes": 575799
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/6b6c601d235c64f5094d48c721822623c1548b3c.png",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/6b6c601d235c64f5094d48c721822623c1548b3c.png",
+      "bytes": 154877
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/d09b89bc1440f89a732626ee36d917e1167135dc.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/d09b89bc1440f89a732626ee36d917e1167135dc.jpg",
+      "bytes": 896288
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/6fedb3174e0f15744051e1e9ebd1796371eafaba.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/6fedb3174e0f15744051e1e9ebd1796371eafaba.jpg",
+      "bytes": 795383
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/lightbox.css",
+      "file": "_assets/gcdn.myxypt.com/libs/lightbox.css",
+      "bytes": 2532
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/7b3059bc2fed1858767ec874c760fcaf3383bf94.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/7b3059bc2fed1858767ec874c760fcaf3383bf94.jpg",
+      "bytes": 204822
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/7b3059bc2fed1858767ec874c760fcaf3383bf94.jpg?x-oss-process=image/resize,m_lfit,h_1200,w_1200",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/7b3059bc2fed1858767ec874c760fcaf3383bf94__q_493ec14263.jpg",
+      "bytes": 158567
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/b0431c043e1a4881ec66614f3422ff79cbc56ea9.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/b0431c043e1a4881ec66614f3422ff79cbc56ea9.jpg",
+      "bytes": 172178
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/b0431c043e1a4881ec66614f3422ff79cbc56ea9.jpg?x-oss-process=image/resize,m_lfit,h_1200,w_1200",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/b0431c043e1a4881ec66614f3422ff79cbc56ea9__q_493ec14263.jpg",
+      "bytes": 132936
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/92d8443c307f410f0231c79f0cc9297c926c1111.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/92d8443c307f410f0231c79f0cc9297c926c1111.jpg",
+      "bytes": 158864
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/92d8443c307f410f0231c79f0cc9297c926c1111.jpg?x-oss-process=image/resize,m_lfit,h_1200,w_1200",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/92d8443c307f410f0231c79f0cc9297c926c1111__q_493ec14263.jpg",
+      "bytes": 123002
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/a1ad4a7ece19edd67503f14d82b42cd4d4a0c274.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/a1ad4a7ece19edd67503f14d82b42cd4d4a0c274.jpg",
+      "bytes": 190851
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/a1ad4a7ece19edd67503f14d82b42cd4d4a0c274.jpg?x-oss-process=image/resize,m_lfit,h_1200,w_1200",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/a1ad4a7ece19edd67503f14d82b42cd4d4a0c274__q_493ec14263.jpg",
+      "bytes": 149000
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/1aa752177cd5efd0faf81cf8d9d2349dcca4c9db.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/1aa752177cd5efd0faf81cf8d9d2349dcca4c9db.jpg",
+      "bytes": 170018
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/1aa752177cd5efd0faf81cf8d9d2349dcca4c9db.jpg?x-oss-process=image/resize,m_lfit,h_1200,w_1200",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/1aa752177cd5efd0faf81cf8d9d2349dcca4c9db__q_493ec14263.jpg",
+      "bytes": 130921
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/9de7ee5c84d774b7f55564dfa0b9b76f7ee1f254.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/9de7ee5c84d774b7f55564dfa0b9b76f7ee1f254.jpg",
+      "bytes": 208941
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/9de7ee5c84d774b7f55564dfa0b9b76f7ee1f254.jpg?x-oss-process=image/resize,m_lfit,h_1200,w_1200",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/9de7ee5c84d774b7f55564dfa0b9b76f7ee1f254__q_493ec14263.jpg",
+      "bytes": 163499
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/lightbox.js",
+      "file": "_assets/gcdn.myxypt.com/libs/lightbox.js",
+      "bytes": 9512
+    },
+    {
+      "url": "http://gcdn.myxypt.com/images/loading.gif",
+      "file": "_assets/gcdn.myxypt.com/images/loading.gif",
+      "bytes": 457
+    },
+    {
+      "url": "http://gcdn.myxypt.com/images/prev.png",
+      "file": "_assets/gcdn.myxypt.com/images/prev.png",
+      "bytes": 1360
+    },
+    {
+      "url": "http://gcdn.myxypt.com/images/next.png",
+      "file": "_assets/gcdn.myxypt.com/images/next.png",
+      "bytes": 1350
+    },
+    {
+      "url": "http://gcdn.myxypt.com/images/close.png",
+      "file": "_assets/gcdn.myxypt.com/images/close.png",
+      "bytes": 280
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/ee0bb068f7a7896a96f4bc6c0a8b6dbb746228d6.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/ee0bb068f7a7896a96f4bc6c0a8b6dbb746228d6.jpg",
+      "bytes": 912176
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/25/07/b3362f49a543ffe0f388e919b3a9f9c44d381907.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/25/07/b3362f49a543ffe0f388e919b3a9f9c44d381907.jpg",
+      "bytes": 133268
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/ba42503a4d5fe87fa3cde124e839533700a86bbd.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/ba42503a4d5fe87fa3cde124e839533700a86bbd.jpg",
+      "bytes": 293161
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/62fdd497564332089e39712a2826d5447fe70683.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/62fdd497564332089e39712a2826d5447fe70683.jpg",
+      "bytes": 990948
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/a2460b814cbaf371552bd604e7705452e69539d0.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/a2460b814cbaf371552bd604e7705452e69539d0.jpg",
+      "bytes": 915566
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/d52b6f2a887ac6d461ffa08e5c449b1ac466f1ca.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/d52b6f2a887ac6d461ffa08e5c449b1ac466f1ca.jpg",
+      "bytes": 1010370
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/d838dec2aae2b1770fd2ad2f9fb3775c53d942e8.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/d838dec2aae2b1770fd2ad2f9fb3775c53d942e8.jpg",
+      "bytes": 679656
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/bd053dd2c13a68e2d3e280b9902cd6494cf0946c.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/bd053dd2c13a68e2d3e280b9902cd6494cf0946c.jpg",
+      "bytes": 518789
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/bd053dd2c13a68e2d3e280b9902cd6494cf0946c.jpg?x-oss-process=image/resize,m_lfit,h_400,w_400",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/bd053dd2c13a68e2d3e280b9902cd6494cf0946c__q_83a355792f.jpg",
+      "bytes": 135618
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/d838dec2aae2b1770fd2ad2f9fb3775c53d942e8.jpg?x-oss-process=image/resize,m_lfit,h_400,w_400",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/d838dec2aae2b1770fd2ad2f9fb3775c53d942e8__q_83a355792f.jpg",
+      "bytes": 124440
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/d52b6f2a887ac6d461ffa08e5c449b1ac466f1ca.jpg?x-oss-process=image/resize,m_lfit,h_400,w_400",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/d52b6f2a887ac6d461ffa08e5c449b1ac466f1ca__q_83a355792f.jpg",
+      "bytes": 191162
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/07/a2460b814cbaf371552bd604e7705452e69539d0.jpg?x-oss-process=image/resize,m_lfit,h_400,w_400",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/07/a2460b814cbaf371552bd604e7705452e69539d0__q_83a355792f.jpg",
+      "bytes": 181962
+    },
+    {
+      "url": "http://cdn.myxypt.com/6309703b/23/06/4161823784c7aa2cf77e876b5112ac7c8f3cde46.jpg",
+      "file": "_assets/cdn.myxypt.com/6309703b/23/06/4161823784c7aa2cf77e876b5112ac7c8f3cde46.jpg",
+      "bytes": 244215
+    },
+    {
+      "url": "https://api.map.baidu.com/api?v=2.0&ak=nSxiPohfziUaCuONe4ViUP2N&s=1",
+      "file": "_assets/api.map.baidu.com/api__q_0498b96e55",
+      "bytes": 254
+    }
+  ],
+  "failed": [
+    {
+      "url": "http://gcdn.myxypt.com/fonts/glyphicons-halflings-regular.eot",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://gcdn.myxypt.com/fonts/glyphicons-halflings-regular.eot?",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://gcdn.myxypt.com/fonts/glyphicons-halflings-regular.woff",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://gcdn.myxypt.com/fonts/glyphicons-halflings-regular.ttf",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://gcdn.myxypt.com/fonts/glyphicons-halflings-regular.svg",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/images/loading.gif",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/images/validator_default.png",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/images/validator_simple.png",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://gcdn.myxypt.com/libs/owl.video.play.png",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://cdn.myxypt.com/fonts/iconfont.eot?t=1565855015741",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://cdn.myxypt.com/fonts/iconfont.woff?t=1565855015741",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://cdn.myxypt.com/fonts/iconfont.ttf?t=1565855015741",
+      "status": 404,
+      "type": "asset"
+    },
+    {
+      "url": "http://cdn.myxypt.com/fonts/iconfont.svg?t=1565855015741",
+      "status": 404,
+      "type": "asset"
+    }
+  ]
+}
